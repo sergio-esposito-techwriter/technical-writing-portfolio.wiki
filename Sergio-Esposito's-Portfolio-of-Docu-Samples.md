@@ -12,4 +12,10 @@ Here is my documentation
 
 ![This is my Image 1](https://github.com/sergio-esposito-techwriter/technical-writing-portfolio/blob/main/image1.JPG)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 [sergio.esposito.techwriter@gmail.com](mailto:sergio.esposito.techwriter@gmail.com)
