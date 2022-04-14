@@ -9,4 +9,4 @@ Here is my documentation
 
 ![This is my Image 1](https://github.com/sergio-esposito-techwriter/technical-writing-portfolio/blob/main/image1.JPG)
 
-[sergio.esposito.techwriter@gmail.com](mailito:sergio.esposito.techwriter@gmail.com)
+[google](www.google.com)
